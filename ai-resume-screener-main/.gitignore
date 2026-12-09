@@ -1,0 +1,14 @@
+.agents
+data/*
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+artifacts/
+.pytest_cache/
+
+web/frontend/node_modules/
+web/frontend/dist/
+*.db
+*.sqlite3
+MANIFEST.md5
