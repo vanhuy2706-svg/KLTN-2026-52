@@ -14,7 +14,7 @@ Mở **Docker Desktop** → Accept → Skip (không cần đăng nhập) → ch�
 
 **Cho Docker tự bật cùng máy** (đỡ phải mở mỗi lần): Docker Desktop → biểu tượng bánh răng **Settings** → **General** → tick **Start Docker Desktop when you sign in to your computer** → **Apply**.
 
-**c) Tải code:** vào https://github.com/nhien36hk/ai-resume-screener → nút xanh **Code** → **Download ZIP** → giải nén (ví dụ ra Desktop).
+**c) Tải code:** vào (https://github.com/vanhuy2706-svg/KLTN-2026-52) → nút xanh **Code** → **Download ZIP** → giải nén (ví dụ ra Desktop).
 
 **d) Chép file dữ liệu `data-full.zip` được gửi kèm** vào thư mục code vừa giải nén, nằm cạnh file `docker-compose.yml`. **Chưa giải nén vội**, Bước 2 sẽ giải nén bằng lệnh.
 
