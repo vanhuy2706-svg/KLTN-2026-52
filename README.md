@@ -76,7 +76,7 @@ docker compose up -d --build
 - **Lần đầu mất khoảng 10–20 phút** để tải và cài thư viện, mô hình. Cần có mạng. Chữ chạy liên tục là bình thường, đừng đóng VS Code.
 - Xong khi thấy `Container ai-resume-screener  Started`. Các lần sau chỉ mất vài giây.
 
-Tiếp theo gõ lệnh sau để **xem nhật ký hệ thống** (để terminal này mở suốt buổi thuyết trình):
+Tiếp theo gõ lệnh sau để **xem nhật ký hệ thống** (để terminal này mở suốt ):
 ```
 docker compose logs -f
 ```
